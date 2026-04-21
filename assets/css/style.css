@@ -1,0 +1,9 @@
+/* ============================================================
+   assets/css/style.css — Główny plik CSS (importuje partiale)
+   ============================================================ */
+
+@import url('tokens.css');
+@import url('layout.css');
+@import url('components.css');
+@import url('header.css');
+@import url('shop.css');

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#1e2330"/>
+  <text x="200" y="130" text-anchor="middle" font-family="serif" font-size="60" fill="#2a3045">🎣</text>
+  <text x="200" y="185" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#4a5568" letter-spacing="2">BRAK ZDJĘCIA</text>
+  <rect x="160" y="195" width="80" height="1" fill="#2a3045"/>
+</svg>
